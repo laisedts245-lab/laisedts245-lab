@@ -27,7 +27,7 @@ Aqui você vai encontrar:
 
 ## 💬 Contato
 
-- [LinkedIn]([(https://www.linkedin.com/in/laise-dantas/))  
+- [LinkedIn](https://www.linkedin.com/in/laise-dantas/)  
 - [Behance](https://www.behance.net/laisedantas)
 
 Obrigada por visitar meu espaço!
